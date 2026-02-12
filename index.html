@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Media Showcase</title>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Interactive Media Showcase</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#videos">Videos</a></li>
+                <li><a href="#music">Music</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+            </ul>
+        </nav>
+        <hr>
+    </header>
+
+    <!-- Video Section (Working Online Video) -->
+    <section id="videos" class="media-section">
+        <h2>Videos</h2>
+
+        <div class="video-item">
+            <h3>Big Buck Bunny Demo</h3>
+
+            <video width="500" controls>
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+
+            <p>This is a demo video embedded using the HTML5 video tag.</p>
+        </div>
+
+        <hr>
+    </section>
+
+    <!-- Audio Section (Local File – Not Online) -->
+    <section id="music" class="media-section">
+        <h2>Music</h2>
+
+        <div class="audio-item">
+            <h3>Sample Audio Track</h3>
+
+            <audio controls>
+                <source src="audio/sample-audio.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+
+            <p>This audio file should be stored inside the "audio" folder.</p>
+        </div>
+
+        <hr>
+    </section>
+
+    <!-- Image Gallery Section (Working Online Images) -->
+    <section id="gallery" class="media-section">
+        <h2>Image Gallery</h2>
+
+        <div class="gallery-container">
+
+            <div class="gallery-image">
+                <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+                     alt="Beautiful mountain landscape"
+                     width="300">
+            </div>
+
+            <div class="gallery-image">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+                     alt="Ocean sunset view"
+                     width="300">
+            </div>
+
+            <div class="gallery-image">
+                <img src="https://images.unsplash.com/photo-1494526585095-c41746248156"
+                     alt="City skyline at night"
+                     width="300">
+            </div>
+
+        </div>
+
+        <hr>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            &copy;  Sneha Tiwari | Interactive Media Showcase Project |1st year
+        </p>
+    </footer>
+
+</body>
+</html>
